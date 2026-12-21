@@ -110,8 +110,8 @@ class FreeformTaskStackListener(
         }
     }
 
-    override fun onTaskRequestedOrientationChanged(taskId: Int, requestedOrientation: Int) {
-        super.onTaskRequestedOrientationChanged(taskId, requestedOrientation)
+    override fun onActivityRequestedOrientationChanged(taskId: Int, requestedOrientation: Int) {
+        super.onActivityRequestedOrientationChanged(taskId, requestedOrientation)
         try {
             val tasks = activityTaskManager.getTasks(100)
             val taskInfo = tasks.find { it.taskId == taskId }

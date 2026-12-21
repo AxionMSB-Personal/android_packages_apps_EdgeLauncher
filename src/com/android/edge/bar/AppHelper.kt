@@ -31,7 +31,7 @@ import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.graphics.painter.BitmapPainter
 import androidx.compose.ui.graphics.painter.Painter
 import com.android.wm.shell.bubbles.IBubbles
-import com.android.wm.shell.shared.bubbles.BubbleAnythingFlagHelper
+import com.android.wm.shell.shared.bubbles.BubbleFlagHelper
 import com.android.wm.shell.shared.bubbles.logging.EntryPoint
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -144,7 +144,7 @@ object AppHelper {
         }
     }
     
-    fun isBubbleSupported(): Boolean = BubbleAnythingFlagHelper.enableCreateAnyBubble()
+    fun isBubbleSupported(): Boolean = BubbleFlagHelper.enableCreateAnyBubble()
 
     fun launchAsBubble(context: Context, packageName: String, activityName: String) {
         try {
